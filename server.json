@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "ai.foreglass/open-data-mcp",
+  "description": "Read-only MCP server for ForeGlass direct-originator open economic datasets (Apache Parquet + DuckDB, zero API keys, zero FRED clickwrap).",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/comuvia/foreglass-open-data-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "foreglass-open-data-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

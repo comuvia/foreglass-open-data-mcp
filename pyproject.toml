@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foreglass-open-data-mcp"
+version = "0.1.0"
+description = "Public read-only Model Context Protocol (MCP) server for ForeGlass direct-originator open economic datasets (DuckDB + Apache Parquet, zero API keys, zero FRED clickwrap)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Comuvia LLC", email = "info@comuvia.com" }]
+keywords = ["mcp", "economics", "macroeconomics", "duckdb", "parquet", "sec-edgar", "foreglass"]
+dependencies = [
+  "duckdb>=1.1.0",
+  "mcp>=1.2.0",
+]
+
+[project.urls]
+Homepage = "https://foreglass.ai/open-data/"
+Repository = "https://github.com/comuvia/foreglass-open-data-mcp"
+
+[project.scripts]
+foreglass-open-data-mcp = "foreglass_open_data_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
